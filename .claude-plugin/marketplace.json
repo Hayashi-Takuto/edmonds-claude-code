@@ -1,0 +1,21 @@
+{
+  "name": "takuto-claude-code",
+  "owner": {
+    "name": "Takuto",
+    "contact": "github.com/Hayashi-Takuto"
+  },
+  "description": "takuto's curated Claude Code setup for productive development",
+  "plugins": [
+    {
+      "name": "takuto-claude-code",
+      "source": "./",
+      "description": "Personal Claude Code configuration with 14 productivity commands and 11 specialized AI agents for modern web development",
+      "version": "1.0.0",
+      "author": {
+        "name": "Takuto",
+        "email": "n2i.t.hayashi@gmail.com"
+      },
+      "tags": ["productivity", "nextjs", "supabase", "go", "react", "development", "api"]
+    }
+  ]
+}
